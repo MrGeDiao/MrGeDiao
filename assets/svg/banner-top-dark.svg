@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="296" viewBox="0 0 1200 296" role="img" aria-label="MrGeDiao · 前字节 AI 产品经理，现在自己写 AI 工具，也做企业 AI 落地咨询">
+  <!-- 顶部通栏主线与标尺 -->
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#E6EDF3" stroke-width="2"/>
+  <text x="0" y="25" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11.5" font-weight="600" letter-spacing="1.4" fill="#4D8BFF">INDEX / 2026</text>
+  <text x="112" y="25" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11.5" letter-spacing="1.2" fill="#6E7681">·  GITHUB PROFILE</text>
+  <text x="1200" y="25" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11.5" letter-spacing="1.2" fill="#6E7681" text-anchor="end">AI TOOLS  /  EVALUATION  /  ADVISORY</text>
+  <line x1="0" y1="38" x2="1200" y2="38" stroke="#2A313C" stroke-width="1"/>
+
+  <!-- 垂直网格分隔线 + 建筑准星 -->
+  <line x1="744" y1="38" x2="744" y2="290" stroke="#2A313C" stroke-width="1"/>
+  <g stroke="#4B5563" stroke-width="1"><line x1="739" y1="38" x2="749" y2="38"/><line x1="744" y1="33" x2="744" y2="43"/></g>
+  <g stroke="#4B5563" stroke-width="1"><line x1="739" y1="290" x2="749" y2="290"/><line x1="744" y1="285" x2="744" y2="295"/></g>
+
+  <!-- 左栏：超大号身份与定位 -->
+  <text x="0" y="132" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="78" font-weight="700" letter-spacing="-2.8" fill="#F0F2F5">MrGeDiao</text>
+  <text x="2" y="182" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="24" font-weight="600" fill="#F0F2F5">前字节 AI 产品经理，现在自己写 AI 工具</text>
+  <text x="2" y="216" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="16.5" fill="#9CA3AF">也给中小企业做 AI 落地咨询。关心模型交出来的东西靠不靠得住。</text>
+
+  <!-- 左下索引标尺 -->
+  <text x="2" y="264" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="12" letter-spacing="0.6" fill="#6E7681">01 SHUORENHUA   ·   02 SANTI   ·   03 ZHENHUO   ·   04 REALZOEUS   ·   05 PAPER-READING-ZH</text>
+
+  <!-- 右栏：建筑规格表（无外框，细线分隔） -->
+  <text x="776" y="72" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#4D8BFF">BACKGROUND</text>
+  <text x="776" y="102" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#F0F2F5">前字节跳动 AI 产品经理，现独立构建</text>
+
+  <line x1="776" y1="124" x2="1200" y2="124" stroke="#2A313C" stroke-width="1"/>
+  <text x="776" y="152" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#6E7681">CURRENT FOCUS</text>
+  <text x="776" y="182" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="16" font-weight="500" fill="#F0F2F5">中文去 AI 味 · 多模型协同 · 真实任务评测</text>
+
+  <line x1="776" y1="204" x2="1200" y2="204" stroke="#2A313C" stroke-width="1"/>
+  <text x="776" y="232" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#6E7681">DIRECT CONTACT</text>
+  <text x="776" y="264" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="16.5" font-weight="600" fill="#4D8BFF">zcoeus@protonmail.com</text>
+
+  <!-- 底部瑞士出版物双线收口 -->
+  <line x1="0" y1="290" x2="1200" y2="290" stroke="#E6EDF3" stroke-width="1.5"/>
+  <line x1="0" y1="295" x2="1200" y2="295" stroke="#2A313C" stroke-width="1"/>
+</svg>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="还在做的四个项目：santi、zhenhuo、realzoeus、paper-reading-zh">
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#E6EDF3" stroke-width="2"/>
+
+  <!-- 表头 -->
+  <text x="0" y="30" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#6E7681">NO. / PROJECT</text>
+  <text x="240" y="30" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#6E7681">STATUS</text>
+  <text x="364" y="30" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#6E7681">PURPOSE &amp; METHOD</text>
+  <text x="852" y="30" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#6E7681">BOUNDARY</text>
+
+  <line x1="0" y1="48" x2="1200" y2="48" stroke="#E6EDF3" stroke-width="1"/>
+  <g stroke="#4B5563" stroke-width="1"><line x1="348" y1="48" x2="356" y2="48"/><line x1="352" y1="44" x2="352" y2="52"/></g>
+  <g stroke="#4B5563" stroke-width="1"><line x1="832" y1="48" x2="840" y2="48"/><line x1="836" y1="44" x2="836" y2="52"/></g>
+
+  <!-- Row 02 -->
+  <text x="0" y="84" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="12" font-weight="600" fill="#4D8BFF">02</text>
+  <text x="28" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#F0F2F5">santi</text>
+  <text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="13.5" fill="#6E7681">三体 · 多模型协同</text>
+
+  <rect x="240" y="68" width="74" height="24" fill="#161B22" stroke="#2A313C" stroke-width="1"/>
+  <text x="277.0" y="84" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="0.5" fill="#6E7681" text-anchor="middle">PRIVATE</text>
+
+  <text x="364" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#F0F2F5">AGY / Claude Code 只做拆解、写任务卡与拍板；</text>
+  <text x="364" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">Codex、DeepSeek、Grok、Agy 按额度异步并行干活。</text>
+
+  <text x="852" y="86" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" fill="#9CA3AF">写入隔离在独立 git worktree；</text>
+  <text x="852" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" fill="#9CA3AF">跨家族审查，验证通过才放行。</text>
+
+  <line x1="0" y1="150" x2="1200" y2="150" stroke="#2A313C" stroke-width="1"/>
+  <!-- Row 03 -->
+  <text x="0" y="186" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="12" font-weight="600" fill="#4D8BFF">03</text>
+  <text x="28" y="188" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#F0F2F5">zhenhuo</text>
+  <text x="28" y="214" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="13.5" fill="#6E7681">真活 · 模型实测</text>
+
+  <rect x="240" y="170" width="74" height="24" fill="#161B22" stroke="#2A313C" stroke-width="1"/>
+  <text x="277.0" y="186" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="0.5" fill="#6E7681" text-anchor="middle">PRIVATE</text>
+
+  <text x="364" y="188" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#F0F2F5">新模型发布当天跑固定真活：代码、审查、改写与</text>
+  <text x="364" y="216" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">6 道真实修 bug（取自 santi 与说人话修复提交）。</text>
+
+  <text x="852" y="188" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" fill="#9CA3AF">不做综合榜单；题目与判分 KEY</text>
+  <text x="852" y="216" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" fill="#9CA3AF">不公开，避免被训练集吃进去。</text>
+
+  <line x1="0" y1="252" x2="1200" y2="252" stroke="#2A313C" stroke-width="1"/>
+  <!-- Row 04 -->
+  <text x="0" y="288" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="12" font-weight="600" fill="#4D8BFF">04</text>
+  <text x="28" y="290" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#F0F2F5">realzoeus</text>
+  <text x="28" y="316" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="13.5" fill="#6E7681">X 编辑台</text>
+
+  <rect x="240" y="272" width="74" height="24" fill="#161B22" stroke="#2A313C" stroke-width="1"/>
+  <text x="277.0" y="288" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="0.5" fill="#6E7681" text-anchor="middle">PRIVATE</text>
+
+  <text x="364" y="290" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#F0F2F5">Grok 抓热点核链接，多模型并行起草原创与长文，</text>
+  <text x="364" y="318" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">飞书推必回热帖和选题日报，回编号出核查草稿。</text>
+
+  <text x="852" y="290" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" fill="#9CA3AF">所有脚本只读 X、只推草稿；</text>
+  <text x="852" y="318" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" fill="#9CA3AF">绝不自动发帖、回帖、点赞或私信。</text>
+
+  <line x1="0" y1="354" x2="1200" y2="354" stroke="#2A313C" stroke-width="1"/>
+  <!-- Row 05 -->
+  <text x="0" y="390" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="12" font-weight="600" fill="#4D8BFF">05</text>
+  <text x="28" y="392" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="19" font-weight="700" fill="#F0F2F5">paper-reading-zh</text>
+  <text x="28" y="418" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="13.5" fill="#6E7681">中文论文精读 · v0.5.0</text>
+
+  <rect x="240" y="374" width="96" height="24" fill="#13203A" stroke="#4D8BFF" stroke-width="1"/>
+  <text x="288.0" y="390" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="0.5" fill="#4D8BFF" text-anchor="middle">OPEN · 121★</text>
+
+  <text x="364" y="392" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#F0F2F5">精读、TL;DR、工程拆解、多篇比较与证据审计；</text>
+  <text x="364" y="420" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">支持 Codex / Claude Code / Claude &amp; ChatGPT Project。</text>
+
+  <text x="852" y="392" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" fill="#9CA3AF">先声明读了几页，数字标图表出处；</text>
+  <text x="852" y="420" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" fill="#9CA3AF">未核验写未核验，不靠记忆补正文。</text>
+
+  <line x1="0" y1="456" x2="1200" y2="456" stroke="#E6EDF3" stroke-width="1.5"/>
+</svg>

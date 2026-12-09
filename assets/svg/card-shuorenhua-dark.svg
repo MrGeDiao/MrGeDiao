@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="代表作：说人话 / shuorenhua — 中文优先的去 AI 味改稿 skill">
+  <!-- 顶部主线 -->
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#E6EDF3" stroke-width="2"/>
+
+  <!-- 刊头：序号 + 项目名 + 核心指标 -->
+  <text x="0" y="64" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="48" font-weight="700" letter-spacing="-1.5" fill="#4D8BFF">01</text>
+  <text x="76" y="44" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#F0F2F5">说人话</text>
+  <text x="174" y="44" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="20" fill="#6E7681">/ shuorenhua</text>
+  <text x="76" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">中文优先的去 AI 味改稿 skill  ·  开源于 2026-03  ·  终端与网页通用</text>
+
+  <!-- 右上三组数据（仅垂直细线分隔） -->
+  <line x1="760" y1="22" x2="760" y2="74" stroke="#2A313C" stroke-width="1"/>
+  <text x="782" y="48" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="23" font-weight="700" fill="#F0F2F5">v2.8.0</text>
+  <text x="782" y="70" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="10.5" letter-spacing="1" fill="#6E7681">LATEST RELEASE</text>
+
+  <line x1="916" y1="22" x2="916" y2="74" stroke="#2A313C" stroke-width="1"/>
+  <text x="938" y="48" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="23" font-weight="700" fill="#F0F2F5">123</text>
+  <text x="938" y="70" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="10.5" letter-spacing="1" fill="#6E7681">REGRESSION CASES</text>
+
+  <line x1="1084" y1="22" x2="1084" y2="74" stroke="#2A313C" stroke-width="1"/>
+  <text x="1200" y="48" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="23" font-weight="700" fill="#4D8BFF" text-anchor="end">3,000+</text>
+  <text x="1200" y="70" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="10.5" letter-spacing="1" fill="#6E7681" text-anchor="end">GITHUB STARS</text>
+
+  <!-- 中部三栏细线网格 -->
+  <line x1="0" y1="96" x2="1200" y2="96" stroke="#2A313C" stroke-width="1"/>
+  <line x1="400" y1="96" x2="400" y2="262" stroke="#2A313C" stroke-width="1"/>
+  <line x1="800" y1="96" x2="800" y2="262" stroke="#2A313C" stroke-width="1"/>
+  <g stroke="#4B5563" stroke-width="1"><line x1="395" y1="96" x2="405" y2="96"/><line x1="400" y1="91" x2="400" y2="101"/></g>
+  <g stroke="#4B5563" stroke-width="1"><line x1="795" y1="96" x2="805" y2="96"/><line x1="800" y1="91" x2="800" y2="101"/></g>
+
+  <!-- 栏 1：问题 -->
+  <text x="0" y="126" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#4D8BFF">01 / PROBLEM</text>
+  <text x="0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#F0F2F5">解决什么</text>
+  <text x="0" y="186" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">模型改写中文常夹带套话、重复铺垫</text>
+  <text x="0" y="212" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">和生硬翻译腔，改着改着还会把原文</text>
+  <text x="0" y="238" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">里的数字、条件和作者口气顺手丢掉。</text>
+
+  <!-- 栏 2：做法 -->
+  <text x="424" y="126" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#6E7681">02 / APPROACH</text>
+  <text x="424" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#F0F2F5">怎么工作</text>
+  <text x="424" y="186" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">先保事实、数字、条件与立场，再删</text>
+  <text x="424" y="212" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">套话；原文没问题不动。v2.8 支持</text>
+  <text x="424" y="238" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">直接改本地文件，报编号即可逐字还原。</text>
+
+  <!-- 栏 3：验证 -->
+  <text x="824" y="126" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#6E7681">03 / VERIFICATION</text>
+  <text x="824" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#F0F2F5">怎么验证</text>
+  <text x="824" y="186" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">发版前跑 123 条回归（高拟真合成</text>
+  <text x="824" y="212" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">样本），v2.6 58 条正常文本 0 误改；</text>
+  <text x="824" y="238" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#9CA3AF">v2.8 补做消融与跨模型实测并公开。</text>
+
+  <!-- 底部平台信息带（极简浅底） -->
+  <rect x="0" y="264" width="1200" height="52" fill="#161B22"/>
+  <line x1="0" y1="264" x2="1200" y2="264" stroke="#2A313C" stroke-width="1"/>
+  <line x1="0" y1="316" x2="1200" y2="316" stroke="#E6EDF3" stroke-width="1.5"/>
+
+  <text x="20" y="295" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#4D8BFF">PLATFORMS</text>
+  <text x="128" y="295" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" font-weight="500" fill="#F0F2F5">Claude Code  ·  Codex  ·  Cursor  ·  ChatGPT / Claude 网页端</text>
+  <text x="1180" y="295" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="13" fill="#6E7681" text-anchor="end">npx skills add MrGeDiao/shuorenhua</text>
+</svg>

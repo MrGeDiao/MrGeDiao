@@ -1,114 +1,77 @@
-# MrGeDiao Profile — Signal Index
+# MrGeDiao Profile — Swiss Editorial × Architectural Grid
 
 ## 1. Purpose
 
-这是一个个人 GitHub 首页，先介绍人，再介绍项目。访客应在第一屏看懂：作者是前字节 AI 产品经理，现在自己写代码做 AI 工具，也做企业 AI 落地咨询。代表作是「说人话」；其他活跃项目（含 paper-reading-zh）只在矩阵里占一行，已归档项目不上首页。
+个人 GitHub 首页，先让人看懂作者是谁、在意什么问题，再看代表作与正在维护的项目。访客在第一屏就能确认：前字节 AI 产品经理，现在自己写 AI 工具，也给中小企业做 AI 落地咨询。
 
-2026-09-24 内容改版：视觉系统不变，页面结构从「项目陈列」改为「人 → 代表作 → 现在还在做 → 咨询」。
-
-2026-11-09 内容更新：视觉系统不变，矩阵换成当前活跃项目。
+2026-12-09 全面重设计：摒弃旧版「灰框 + 顶条」的仪表盘卡片套路，转向**瑞士极简刊物 × 建筑蓝图**（亮/暗双主题自适应），彻底去除模板感与宣传腔。
 
 ## 2. Visual Direction
 
-方向：**独立研究所 / Signal Index**。
-
-页面像一份仍在更新的研究索引：骨白底、石墨字、电蓝信号、清楚的编号和字段。它不是实验室复古档案，也不是开发者终端；视觉更接近现代技术索引和研究计划表。
+方向：**瑞士极简刊物 × 建筑蓝图（Swiss Editorial × Architectural Grid）**。
 
 核心特征：
-
-- 大号身份标题 + 8/4 不对称首屏
-- 电蓝索引号、字段名和数据线
-- 横向研究记录：`PROBLEM / APPROACH / PROOF / PLATFORMS`
-- 私有项目矩阵：`PURPOSE / METHOD / BOUNDARY`
-- 方角、细线、无阴影、无渐变
-- 内容密度高，但段落短、列宽明确
+- **去盒化**：不使用外框灰卡片、顶部 4px 装饰彩条、圆角堆砌或阴影；用通栏 1px 细线（Hairline Rules）、留白、字号跨度和建筑制图十字准星（`+`）建立秩序。
+- **双主题原生融合**：所有 SVG 均提供 Light / Dark 双版本，画布透明（直接承接 GitHub 亮/暗页面底色），在 `README.md` 中通过 `<picture>` + `prefers-color-scheme` 自动切换，消除暗色模式下的白块割裂感。
+- **单一网格轴线**：全页 SVG 统一 `viewBox="0 0 1200 H"`，左右边距 `0`（与 GitHub 内容区通栏对齐）或内收对齐同一套垂直参考线（`x=0 / 32 / 300 / 740 / 1168 / 1200`），自上而下形成建筑立面般的对齐节奏。
+- **克制留白与高对比**：大号紧字距标题与极小等宽坐标形成强烈尺度对比；不放花哨彩色技术栈方块图标，不放凑数的通用四步流程图。
 
 ## 3. Tokens
 
+### Light Theme（默认，承接 GitHub `#FFFFFF`）
+
 | Token | Value | Role |
 | --- | --- | --- |
-| `canvas` | `#F7F8F5` | 页面与 SVG 主画布 |
-| `surface` | `#FFFFFF` | 局部研究记录底色 |
-| `ink` | `#101318` | 标题、主文案 |
-| `body` | `#66707C` | 正文、说明 |
-| `muted` | `#929AA5` | 次级标签、坐标、日期 |
-| `line` | `#D7DCE2` | 网格、表格和分隔线 |
-| `signal` | `#246BFD` | 全页唯一强调色 |
-| `signal-soft` | `#E8F0FF` | 极少量蓝色弱底，只用于标签 |
+| `bg` | `transparent` | 画布透明，直融 GitHub 亮色背景 |
+| `surface` | `#F5F5F2` | 极少量结构浅灰纸面（仅用于局部信息带/焦点底） |
+| `ink` | `#0F1115` | 主标题、核心正文、实线强调 |
+| `body` | `#4A505C` | 正文、说明 |
+| `muted` | `#858C99` | 索引号、坐标、日期、次级标注 |
+| `rule` | `#DCDEE4` | 常规水平/垂直细线 |
+| `rule-strong` | `#0F1115` | 刊头与分区主分隔线 |
+| `accent` | `#0044CC` | 全页唯一强调色（国际建筑蓝，仅用于关键索引、折线、锚点） |
 
-禁止新增第二强调色。图标本身可以保留技术品牌原色，但不得把它们扩散为页面 UI 色。
+### Dark Theme（承接 GitHub `#0D1117`）
+
+| Token | Value | Role |
+| --- | --- | --- |
+| `bg` | `transparent` | 画布透明，直融 GitHub 暗色背景 |
+| `surface` | `#161B22` | 极少量暗室结构底面 |
+| `ink` | `#F0F2F5` | 主标题、核心正文 |
+| `body` | `#9CA3AF` | 正文、说明 |
+| `muted` | `#6E7681` | 索引号、坐标、日期、次级标注 |
+| `rule` | `#2A313C` | 常规水平/垂直细线 |
+| `rule-strong` | `#E6EDF3` | 刊头与分区主分隔线 |
+| `accent` | `#4D8BFF` | 暗底高对比钴蓝 |
+
+严禁引入第二强调色。
 
 ## 4. Typography
 
-- Sans：`-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Segoe UI', sans-serif`
-- Mono：`ui-monospace, 'SF Mono', 'JetBrains Mono', 'Cascadia Code', monospace`
-- 身份标题：sans 72–82px / 760，紧字距
-- 主定位：sans 30–34px / 700
-- 分区标题：sans 22–26px / 700
-- 正文：sans 15–18px / 400–500
-- 字段、索引、项目名、数据：mono 11–18px
-- 不使用衬线体，不靠全大写长句制造气势
-- SVG 不会替 CJK 文本自动换行；写入前先用「字号 × 字数」粗估宽度，再按实际渲染检查列边界和相邻元素
+- Sans：`-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif`
+- Mono：`ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace`
+- 刊头姓名：sans 76px / 700，字距 `-2.5px`
+- 大号数据 / 索引号：mono 44–56px / 600–700，紧字距
+- 分区标题 / 项目名：sans 22–26px / 700
+- 正文：sans 15–17px / 400–500（缩放至 GitHub 约 896px 内容宽时仍清晰易读）
+- 元数据 / 字段名 / 坐标：mono 12–13px / 500，字距 `0.8–1.2px`
+- SVG 不对 CJK 自动换行；写入前按字号与字数估算宽度，并在 Chrome 实际渲染后检查每列右边界。
 
-## 5. Layout
+## 5. Modules
 
-### Hero
+1. **`banner-top.svg` / `banner-top-dark.svg`**（1200×290）：刊头首屏。顶部细标尺 + 编号，左侧超大号 `MrGeDiao` 与一句中文定位，右侧无框建筑规格表（身份 / 当前重心 / 联系方式），底部通栏粗细双线收口。
+2. **`card-shuorenhua.svg` / `card-shuorenhua-dark.svg`**（1200×310）：代表作「说人话」规格表。顶部 `01` 序号 + 项目名 + 核心实证指标，下方三栏细线网格交代问题、做法与验证。
+3. **`star-growth.svg` / `star-growth-dark.svg`**（1200×340）：由 `scripts/gen-star-growth.py` 自动生成。无外框通栏精密折线图，自适应 Y 轴步长（避免高星数时网格过密），标注关键发版节点。
+4. **`lab-notes.svg` / `lab-notes-dark.svg`**（1200×440）：其余四个活跃项目（`santi`、`zhenhuo`、`realzoeus`、`paper-reading-zh`）的瑞士索引表，四列（项目 / 状态 / 做法 / 边界），以 1px 横线分隔。
+5. **`consulting.svg` / `consulting-dark.svg`**（1200×210）：企业 AI 落地咨询三栏文字版面（看流程 / 挑单点 / 带上手），无装饰图标盒子，直白交代做法。
 
-- 1200px viewBox 下按 8/4 分栏：左侧身份、一句定位和三栏（背景 / 现在 / 咨询），右侧是「现在在做」四项清单加联系邮箱块。
-- 顶部是 `SIGNAL INDEX / PERSONAL EDITION` 元数据行。
-- 底部三栏使用真实 Tabler 图标：user、code、briefcase。
-- 右栏只放页面上真实存在、可核实的内容，不放虚设字段，也不复述主标题。
+## 6. Motion & QA
 
-### About
+- 全页静态，无 SMIL 动画，无阴影，无渐变，无圆角卡片。
+- 视觉改动必须同时渲染 **Light（白底）** 与 **Dark（`#0D1117` 底）** 整页预览，以 GitHub 实际约 896px 内容宽检查：对比度、列宽溢出、中英混排对齐、数据准确性。
 
-- 「关于我」两段正文，下接双栏表格：左侧 skillicons + 工具行，右侧「做事方式」面板（写清需求 → 自己写代码 → 测试验收 → 上线维护）。
+## 7. Avoid
 
-### Flagship
-
-- 只放「说人话」一条横向研究记录，不是圆角卡片。
-- 左侧大号 `01`，右侧依次为项目、问题、做法、验证和平台。
-- README 正文继续提供链接与动态 shields，不能只把文字封在图片里。
-
-### Data
-
-- star 曲线由脚本生成，曲线、终点和数字都用电蓝。
-- 不放静态活动快照（会过期，且 GitHub 页面自带贡献图）。
-- 一张图里只用一种视觉编码：高度就是高度，不再叠加透明度或格数表达同一个量。
-
-- skillicons 只列实际用到的技术，不新增“熟练度”“百分比”或技术栈评分。
-
-### Other Work
-
-- 三个私有项目 + paper-reading-zh 使用统一矩阵（`PURPOSE / METHOD / BOUNDARY`），不做浮动卡。
-- 每个项目至少写清用途、方法和边界；信息来自仓库事实，不写发布宣言。
-- 允许公开私有项目名和设计取舍，不公开 secret、主机地址和内部敏感路径。
-
-### Consulting
-
-- 四步横向面板：看业务流程 → 选一个小场景 → 带团队上手 → 复盘；编号 + Tabler 图标 + 两行说明。
-
-## 6. Icons & Assets
-
-- 通用线性图标使用 Tabler Icons（MIT），不自行画风格不一致的图标。
-- 技术品牌图标使用 skillicons.dev / Simple Icons 等真实来源。
-- 不使用动物、显微镜等纯装饰插画；方案图中的此类元素不是实现目标。
-
-## 7. Motion & Depth
-
-- 全页静态，无 SMIL。
-- 默认无阴影；层级靠背景、线、间距和字号。
-- 默认方角；只有外部 shields 保持其自身形状。
-
-## 8. Responsive & QA
-
-- SVG 统一 1200px viewBox，缩放到 GitHub 约 900px 内容宽度时正文仍可读。
-- 关键正文不小于 14px；表格列不得出现文字互相覆盖。
-- 视觉改动必须同时检查：选中稿、900px SVG 渲染、整页预览。
-- QA 固定看五项：字体层级、列宽和节奏、颜色、图标来源、文案保真。
-
-## 9. Avoid
-
-- 朱砂、暖纸、印章、宋体、杂志封面语汇
-- 深色终端、黑底代码卡、霓虹或发光
-- 渐变、玻璃、阴影、圆角卡片堆
-- 空泛口号、AI 宣传腔、为完整而凑出的指标
+- 灰框套娃卡片、顶部 4px 彩色横杠、圆角气泡、投影、玻璃态
+- 彩色技术栈小图标堆、凑数的通用流程四宫格
+- 宣传腔、空口号、未核验的数字、AI 自我吹捧
