@@ -2,7 +2,7 @@
 
 ## 1. Purpose
 
-个人 GitHub 首页，先让人看懂作者是谁、在意什么问题，再看代表作与正在维护的项目。访客在第一屏就能确认：前字节 AI 产品经理，现在自己写 AI 工具，也给中小企业做 AI 落地咨询。
+个人 GitHub 首页，先让人看懂作者是谁、在意什么问题，再看代表作与正在维护的项目。访客在第一屏就能确认：前字节 AI 产品经理，现在自己写 AI 工具，关心模型交出来的东西靠不靠得住。
 
 2026-12-09 全面重设计：摒弃旧版「灰框 + 顶条」的仪表盘卡片套路，转向**瑞士极简刊物 × 建筑蓝图**（亮/暗双主题自适应），彻底去除模板感与宣传腔。
 
@@ -61,9 +61,9 @@
 
 1. **`banner-top.svg` / `banner-top-dark.svg`**（1200×290）：刊头首屏。顶部细标尺 + 编号，左侧超大号 `MrGeDiao` 与一句中文定位，右侧无框建筑规格表（身份 / 当前重心 / 联系方式），底部通栏粗细双线收口。
 2. **`card-shuorenhua.svg` / `card-shuorenhua-dark.svg`**（1200×310）：代表作「说人话」规格表。顶部 `01` 序号 + 项目名 + 核心实证指标，下方三栏细线网格交代问题、做法与验证。
-3. **`star-growth.svg` / `star-growth-dark.svg`**（1200×340）：由 `scripts/gen-star-growth.py` 自动生成。无外框通栏精密折线图，自适应 Y 轴步长（避免高星数时网格过密），标注关键发版节点。
-4. **`lab-notes.svg` / `lab-notes-dark.svg`**（1200×440）：其余四个活跃项目（`santi`、`zhenhuo`、`realzoeus`、`paper-reading-zh`）的瑞士索引表，四列（项目 / 状态 / 做法 / 边界），以 1px 横线分隔。
-5. **`consulting.svg` / `consulting-dark.svg`**（1200×210）：企业 AI 落地咨询三栏文字版面（看流程 / 挑单点 / 带上手），无装饰图标盒子，直白交代做法。
+3. **`card-santi.svg` / `card-santi-dark.svg`**（1200×320）：第二代表作「三体」，与说人话卡片同一网格（序号 `02`、三组指标、三栏、底部路由信息带）。
+4. **`star-growth.svg` / `star-growth-dark.svg`**（1200×340）：由 `scripts/gen-star-growth.py` 自动生成。无外框通栏精密折线图，自适应 Y 轴步长（避免高星数时网格过密），标注关键发版节点。
+5. **`lab-notes.svg` / `lab-notes-dark.svg`**（1200×256）：其他项目（`realzoeus`、`paper-reading-zh`）的瑞士索引表，四列（项目 / 状态 / 做法 / 边界），以 1px 横线分隔。
 
 ## 6. Motion & QA
 

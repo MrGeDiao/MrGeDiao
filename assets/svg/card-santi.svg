@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="代表作：三体 / santi — 自用的多 Agent 调度与评测 skill">
+  <!-- 顶部主线 -->
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#0F1115" stroke-width="2"/>
+
+  <!-- 刊头：序号 + 项目名 + 核心指标 -->
+  <text x="0" y="64" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="48" font-weight="700" letter-spacing="-1.5" fill="#0044CC">02</text>
+  <text x="76" y="44" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="28" font-weight="700" fill="#0F1115">三体</text>
+  <text x="146" y="44" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="20" fill="#858C99">/ santi</text>
+  <text x="76" y="72" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">自用的多 Agent 调度与评测 skill  ·  私有仓库  ·  主控只判断，worker 干活</text>
+
+  <!-- 右上三组数据（仅垂直细线分隔） -->
+  <line x1="760" y1="22" x2="760" y2="74" stroke="#DCDEE4" stroke-width="1"/>
+  <text x="782" y="48" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="23" font-weight="700" fill="#0F1115">5</text>
+  <text x="782" y="70" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="10.5" letter-spacing="1" fill="#858C99">MODEL FAMILIES</text>
+
+  <line x1="916" y1="22" x2="916" y2="74" stroke="#DCDEE4" stroke-width="1"/>
+  <text x="938" y="48" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="23" font-weight="700" fill="#0F1115">2–4×</text>
+  <text x="938" y="70" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="10.5" letter-spacing="1" fill="#858C99">CODEX VS FLASH</text>
+
+  <line x1="1084" y1="22" x2="1084" y2="74" stroke="#DCDEE4" stroke-width="1"/>
+  <text x="1200" y="48" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="23" font-weight="700" fill="#0044CC" text-anchor="end">20+</text>
+  <text x="1200" y="70" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="10.5" letter-spacing="1" fill="#858C99" text-anchor="end">ISSUES FIXED</text>
+
+  <!-- 中部三栏细线网格 -->
+  <line x1="0" y1="96" x2="1200" y2="96" stroke="#DCDEE4" stroke-width="1"/>
+  <line x1="400" y1="96" x2="400" y2="262" stroke="#DCDEE4" stroke-width="1"/>
+  <line x1="800" y1="96" x2="800" y2="262" stroke="#DCDEE4" stroke-width="1"/>
+  <g stroke="#9CA3AF" stroke-width="1"><line x1="395" y1="96" x2="405" y2="96"/><line x1="400" y1="91" x2="400" y2="101"/></g>
+  <g stroke="#9CA3AF" stroke-width="1"><line x1="795" y1="96" x2="805" y2="96"/><line x1="800" y1="91" x2="800" y2="101"/></g>
+
+  <!-- 栏 1：问题 -->
+  <text x="0" y="126" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#0044CC">01 / PROBLEM</text>
+  <text x="0" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#0F1115">解决什么</text>
+  <text x="0" y="186" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">强模型亲自读文件、写每行代码，既费</text>
+  <text x="0" y="212" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">上下文又费额度；只用便宜模型，又缺</text>
+  <text x="0" y="238" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">一个能拆任务、跨家族把关的角色。</text>
+
+  <!-- 栏 2：做法 -->
+  <text x="424" y="126" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#858C99">02 / APPROACH</text>
+  <text x="424" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#0F1115">怎么工作</text>
+  <text x="424" y="186" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">主控只拆任务、读报告、拍板；Codex、</text>
+  <text x="424" y="212" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">DeepSeek、Grok、Gemini 按订阅余量</text>
+  <text x="424" y="238" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">和成本并行干活，各写各的 worktree。</text>
+
+  <!-- 栏 3：验证 -->
+  <text x="824" y="126" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11" font-weight="600" letter-spacing="1.2" fill="#858C99">03 / VERIFICATION</text>
+  <text x="824" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="18" font-weight="700" fill="#0F1115">怎么验证</text>
+  <text x="824" y="186" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">审查方与实现方不同家族；按执行日志</text>
+  <text x="824" y="212" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">核验实际答复的模型，测试跑通才合并。</text>
+  <text x="824" y="238" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="15" fill="#4A505C">用这套流程审三体自己，修了二十多处。</text>
+
+  <!-- 底部平台信息带（极简浅底） -->
+  <rect x="0" y="264" width="1200" height="52" fill="#F5F5F2"/>
+  <line x1="0" y1="264" x2="1200" y2="264" stroke="#DCDEE4" stroke-width="1"/>
+  <line x1="0" y1="316" x2="1200" y2="316" stroke="#0F1115" stroke-width="1.5"/>
+
+  <text x="20" y="295" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="11.5" font-weight="600" letter-spacing="1.2" fill="#0044CC">ROUTING</text>
+  <text x="128" y="295" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', sans-serif" font-size="14.5" font-weight="500" fill="#0F1115">AGY / Claude Code  →  Codex  ·  DeepSeek  ·  Grok  ·  Gemini  ·  Claude</text>
+  <text x="1180" y="295" font-family="ui-monospace, 'SF Mono', 'JetBrains Mono', 'Menlo', monospace" font-size="13" fill="#858C99" text-anchor="end">PRIVATE REPO</text>
+</svg>
