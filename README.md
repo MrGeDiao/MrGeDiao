@@ -43,11 +43,11 @@ Ex-ByteDance AI product manager, now building my own agent tools and the evals t
   <img alt="代表作：三体 / santi" src="assets/svg/card-santi.svg" width="100%">
 </picture>
 
-`三体 / santi` 是我自用的多 Agent 调度 skill，仓库私有。高能力模型贵，亲自读每个文件、写每行代码既费上下文又费额度，所以把「判断」和「干活」拆开：Antigravity 或 Claude Code 当主控，只拆任务、写任务卡、读压缩报告和拍板；读代码、写代码和风险审计派给 Codex、DeepSeek、Grok、Gemini 和 Claude 顾问并行去跑，先花已付费订阅的余量，再用按量计费的模型。
+`三体 / santi` 是我自用的多 Agent 调度 skill，仓库私有。高能力模型贵，亲自读每个文件、写每行代码既费上下文又费额度，所以把「判断」和「干活」拆开：Codex、Antigravity 或 Claude Code 都能当主控，只拆任务、写任务卡、读压缩报告和拍板；写代码派给 Codex，读代码、审查和风险审计派给 Gemini 和 Claude 并行去跑，都用已付费的订阅额度。Codex 额度快用完时，由主控接手写。
 
 几条硬规矩：每个写代码的任务一个 git worktree；审查方必须和实现方不同模型家族；每个 pass 按执行日志核验实际答复的模型，静默兜底、模型漂移都不算数；agent 之间意见一致不算放行，可复现的测试跑通才合并。v3 重构后用这套流程审三体自己，修了二十多个问题。
 
-派活规则也是测出来的：在自建的实现、修 bug 和审查题上，Codex 和 DeepSeek Flash 正确率接近，但两道耗时较长的实现题 Codex 快 2–4 倍（题量小，只当派活参考）。所以小任务优先给 DeepSeek，Codex 额度留给大任务。
+最近一版（`v4.1.0`）主要做减法：DeepSeek 和 Grok 用得少、维护成本高，去掉后只留 Codex、Claude 和 Gemini。型号集中到一个文件，换型号从改十几个文件变成改一个；自检发现同系列新版会提示，换不换由我定。
 
 ## 其他项目
 
